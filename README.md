@@ -5,8 +5,8 @@
 Zero-dependency HTTP security header auditor, Content Security Policy (CSP) Level 3 generator, Subresource Integrity (SRI) SHA-256/384/512 pinning engine, TLS certificate inspector, Cross-Origin Isolation (`COOP`/`COEP`/`CORP`) analyzer, secret leakage scanner, and Model Context Protocol (MCP) server.
 
 - **Local Workstation**: `http://127.0.0.1:8125`
-- **Zoth Studio v2 Dossier**: [https://zoth.nullai.tech/tools/web-security-guard](https://zoth.nullai.tech/tools/web-security-guard)
-- **Repository**: [https://github.com/1nc0gn30/web-security-guard](https://github.com/1nc0gn30/web-security-guard)
+- **Zoth Studio v2 Dossier**: [https://zoth.tech/tools/web-security-guard](https://zoth.tech/tools/web-security-guard)
+- **Repository**: [https://github.com/NullAITech/web-security-guard](https://github.com/NullAITech/web-security-guard)
 
 ## Overview
 
@@ -49,7 +49,7 @@ web-security-guard/
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/web-security-guard.git
+git clone https://github.com/NullAITech/web-security-guard.git
 cd web-security-guard
 pip install -e .
 
@@ -169,4 +169,4 @@ Web Security Guard is 100% free and open-source software with zero paywalls or f
 
 ## License
 
-Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** ([GitHub](https://github.com/1nc0gn30/web-security-guard) · [https://nullai.tech](https://nullai.tech)). MIT License.
+Engineered by **Neal Frazier Tech (@1nc0gn30) • NullAI Platform** ([GitHub](https://github.com/NullAITech/web-security-guard) · [https://nullai.tech](https://nullai.tech)). MIT License.
